@@ -1,0 +1,115 @@
+{
+  "manifest_version": 3,
+  "name": "Ash for Helium",
+  "version": "1.0.0",
+  "description": "Pure black browser chrome and vertical tabs with a distinct active tab.",
+  "theme": {
+    "colors": {
+      "frame": [
+        0,
+        0,
+        0
+      ],
+      "frame_inactive": [
+        0,
+        0,
+        0
+      ],
+      "frame_incognito": [
+        0,
+        0,
+        0
+      ],
+      "frame_incognito_inactive": [
+        0,
+        0,
+        0
+      ],
+      "background_tab": [
+        0,
+        0,
+        0
+      ],
+      "background_tab_inactive": [
+        0,
+        0,
+        0
+      ],
+      "background_tab_incognito": [
+        0,
+        0,
+        0
+      ],
+      "background_tab_incognito_inactive": [
+        0,
+        0,
+        0
+      ],
+      "toolbar": [
+        20,
+        20,
+        20
+      ],
+      "toolbar_button_icon": [
+        216,
+        216,
+        216
+      ],
+      "tab_text": [
+        248,
+        248,
+        248
+      ],
+      "tab_background_text": [
+        138,
+        138,
+        138
+      ],
+      "tab_background_text_inactive": [
+        138,
+        138,
+        138
+      ],
+      "tab_background_text_incognito": [
+        138,
+        138,
+        138
+      ],
+      "tab_background_text_incognito_inactive": [
+        138,
+        138,
+        138
+      ],
+      "bookmark_text": [
+        216,
+        216,
+        216
+      ],
+      "omnibox_background": [
+        0,
+        0,
+        0
+      ],
+      "omnibox_text": [
+        216,
+        216,
+        216
+      ],
+      "ntp_background": [
+        0,
+        0,
+        0
+      ],
+      "ntp_text": [
+        216,
+        216,
+        216
+      ],
+      "ntp_link": [
+        106,
+        159,
+        181
+      ]
+    }
+  }
+}

@@ -2,24 +2,24 @@
   "manifest_version": 3,
   "name": "Ash",
   "version": "1.0.0",
-  "description": "Ash, a dark neutral palette for Brave/Chromium.",
+  "description": "Ash, a pure-black palette for Brave/Chromium.",
   "theme": {
     "colors": {
-      "frame": [24, 24, 24],
-      "frame_inactive": [24, 24, 24],
-      "frame_incognito": [24, 24, 24],
-      "frame_incognito_inactive": [24, 24, 24],
-      "toolbar": [40, 40, 40],
+      "frame": [0, 0, 0],
+      "frame_inactive": [0, 0, 0],
+      "frame_incognito": [0, 0, 0],
+      "frame_incognito_inactive": [0, 0, 0],
+      "toolbar": [20, 20, 20],
       "toolbar_button_icon": [216, 216, 216],
       "tab_text": [216, 216, 216],
-      "tab_background_text": [127, 127, 127],
+      "tab_background_text": [138, 138, 138],
       "bookmark_text": [216, 216, 216],
-      "omnibox_background": [24, 24, 24],
+      "omnibox_background": [0, 0, 0],
       "omnibox_text": [216, 216, 216],
-      "ntp_background": [24, 24, 24],
+      "ntp_background": [0, 0, 0],
       "ntp_text": [216, 216, 216],
       "ntp_link": [106, 159, 181],
-      "button_background": [40, 40, 40]
+      "button_background": [20, 20, 20]
     }
   }
 }
