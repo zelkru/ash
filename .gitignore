@@ -1,3 +1,23 @@
 CLAUDE.md
 AGENTS.md
 Cached Theme.pak
+
+# Local assistant configuration and notes
+CLAUDE.local.md
+AGENTS.override.md
+GEMINI.md
+.claude/
+.agents/
+.agent/
+.codex/
+.gemini/
+.cursor/
+.cursorrules
+**/.github/copilot-instructions.md
+.mcp.json
+.mcp/
+mcp.json
+assistant-memory.md
+assistant-notes.md
+agent-memory.md
+agent-notes.md
