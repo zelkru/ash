@@ -1,15 +1,18 @@
 # Palette
 
-Based on Alacritty's default dark colors. Every port uses these values; change them here first.
+Ash keeps its Alacritty-inspired accent and ANSI colors. Main surfaces are pure black, with neutral steps for interaction states.
 
 | Role | Hex |
 |---|---|
-| background | `#181818` |
-| raised surface (active tab, panels) | `#282828` |
-| selection | `#383838` |
+| Main background | `#000000` |
+| Raised surface and active tab | `#141414` |
+| Hover | `#202020` |
+| Border | `#292929` |
+| Selection | `#303030` |
 | foreground | `#d8d8d8` |
 | bright foreground | `#f8f8f8` |
-| muted (comments, inactive) | `#7f7f7f` |
+| Muted interface text | `#8a8a8a` |
+| Syntax comments | `#7f7f7f` |
 
 | ANSI | Normal | Bright |
 |---|---|---|
@@ -22,5 +25,7 @@ Based on Alacritty's default dark colors. Every port uses these values; change t
 | cyan | `#75b5aa` | `#93d3c3` |
 | white | `#d8d8d8` | `#f8f8f8` |
 
-Syntax red is brightened to `#d06060` in editor-style ports for contrast (4.7:1 on the background).
+Blue marks focus, links, and functions. Green marks strings, additions, and success. Amber marks types, numbers, and warnings. Red marks errors and deletions, with `#d06060` used for readable syntax and diagnostics. Mauve marks keywords and teal marks escapes and regular expressions.
+
+ANSI black stays at `#181818` so it remains distinct from the terminal background.
 Font: `IosevkaTerm Nerd Font Mono`.

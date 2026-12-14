@@ -1,5 +1,5 @@
 /* Ash theme for Discord (Vencord -> Custom CSS / QuickCSS).
-   Palette: bg #181818, raised #282828, text #d8d8d8, muted #7f7f7f. */
+   Palette: bg #000000, raised #141414, text #d8d8d8, muted #7f7f7f. */
 
 :root,
 .theme-dark,
@@ -12,42 +12,42 @@
   --font-code: "IosevkaTerm Nerd Font Mono", Consolas, monospace;
 
   /* Backgrounds (classic variable names) */
-  --background-primary: #181818;
-  --background-secondary: #181818;
-  --background-secondary-alt: #181818;
-  --background-tertiary: #181818;
-  --background-accent: #282828;
-  --background-floating: #282828;
-  --background-mobile-primary: #181818;
-  --background-mobile-secondary: #181818;
-  --chat-background: #181818;
-  --channeltextarea-background: #282828;
-  --deprecated-store-bg: #181818;
-  --background-modifier-hover: rgba(216, 216, 216, 0.06);
-  --background-modifier-selected: rgba(216, 216, 216, 0.10);
+  --background-primary: #000000;
+  --background-secondary: #000000;
+  --background-secondary-alt: #000000;
+  --background-tertiary: #000000;
+  --background-accent: #141414;
+  --background-floating: #141414;
+  --background-mobile-primary: #000000;
+  --background-mobile-secondary: #000000;
+  --chat-background: #000000;
+  --channeltextarea-background: #141414;
+  --deprecated-store-bg: #000000;
+  --background-modifier-hover: #202020;
+  --background-modifier-selected: #303030;
   --background-modifier-active: rgba(216, 216, 216, 0.14);
   --background-modifier-accent: rgba(216, 216, 216, 0.08);
 
   /* Backgrounds (newer variable names) */
-  --background-base-lowest: #181818;
-  --background-base-lower: #181818;
-  --background-base-low: #181818;
-  --background-surface-high: #282828;
-  --background-surface-higher: #282828;
-  --background-surface-highest: #282828;
-  --chat-background-default: #181818;
-  --bg-base-primary: #181818;
-  --bg-base-secondary: #181818;
-  --bg-base-tertiary: #181818;
-  --border-subtle: #282828;
-  --border-normal: #383838;
+  --background-base-lowest: #000000;
+  --background-base-lower: #000000;
+  --background-base-low: #000000;
+  --background-surface-high: #141414;
+  --background-surface-higher: #141414;
+  --background-surface-highest: #141414;
+  --chat-background-default: #000000;
+  --bg-base-primary: #000000;
+  --bg-base-secondary: #000000;
+  --bg-base-tertiary: #000000;
+  --border-subtle: #1c1c1c;
+  --border-normal: #292929;
 
   /* Text */
   --text-normal: #d8d8d8;
   --text-default: #d8d8d8;
   --text-strong: #f8f8f8;
-  --text-muted: #7f7f7f;
-  --text-subtle: #7f7f7f;
+  --text-muted: #8a8a8a;
+  --text-subtle: #8a8a8a;
   --header-primary: #f8f8f8;
   --header-secondary: #a8a8a8;
   --interactive-normal: #a8a8a8;
@@ -81,7 +81,7 @@ body, button, input, textarea, select {
 }
 
 /* Code blocks: Ash syntax colors */
-.hljs { background: #282828 !important; color: #d8d8d8; }
+.hljs { background: #141414 !important; color: #d8d8d8; }
 .hljs-comment, .hljs-quote { color: #7f7f7f; font-style: italic; }
 .hljs-keyword, .hljs-selector-tag, .hljs-built_in { color: #aa759f; }
 .hljs-string, .hljs-addition { color: #90a959; }
@@ -94,5 +94,5 @@ body, button, input, textarea, select {
 
 /* Thin, quiet scrollbars */
 ::-webkit-scrollbar { width: 8px; height: 8px; }
-::-webkit-scrollbar-thumb { background: #383838; border-radius: 4px; }
+::-webkit-scrollbar-thumb { background: #303030; border-radius: 4px; }
 ::-webkit-scrollbar-track { background: transparent; }
