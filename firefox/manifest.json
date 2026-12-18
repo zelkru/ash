@@ -5,7 +5,7 @@
   "description": "Ash, a pure-black palette for Firefox.",
   "browser_specific_settings": {
     "gecko": {
-      "id": "ash-theme@zeldxh"
+      "id": "ash@zelkru"
     }
   },
   "theme": {

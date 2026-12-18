@@ -3,10 +3,10 @@
   "displayName": "Ash",
   "description": "Ash, a dark neutral palette",
   "version": "1.0.0",
-  "publisher": "zeldxh",
+  "publisher": "zelkru",
   "author": {
     "name": "Zel",
-    "url": "https://github.com/zeldxh"
+    "url": "https://github.com/zelkru"
   },
   "engines": {
     "vscode": "^1.60.0"
