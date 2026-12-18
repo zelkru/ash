@@ -1,0 +1,27 @@
+# Ash for rustyfiles: pure black surfaces, neutral steps, blue accent.
+# Install: copy the Ash folder to %APPDATA%\rustyfiles\themes\, then in rustyfiles go to
+# Settings > Appearance, set Theme folder to Ash, Theme to Black, Background material to Solid.
+# Colors come from palette.md.
+
+[dark]
+window_bg = "#000000"
+titlebar_bg = "#000000"
+sidebar_bg = "#000000"
+content_bg = "#000000"
+bar_bg = "#000000"
+card_bg = "#141414"
+tile_bg = "#141414"
+tile_hover = "#202020"
+tab_active = "#141414"
+border = "#292929"
+divider = "#292929"
+hover = "#202020"
+pressed = "#303030"
+selection = "#303030"
+selection_border = "#6a9fb5"
+accent = "#6a9fb5"
+accent_text = "#000000"
+text = "#d8d8d8"
+text_secondary = "#8a8a8a"
+text_tertiary = "#6b6b6b"
+danger = "#d06060"
