@@ -1,0 +1,53 @@
+/* Ash for Limusic (https://github.com/SimoHypers/limusic).
+ *
+ * Limusic loads this file when Settings > Appearance > "Wallpaper palette" is on.
+ * Windows path: %APPDATA%\limusic\matugen.css
+ * Ash is dark only, so the light and the dark selector carry the same values.
+ * Colors come from palette.md.
+ */
+
+html.matugen-theme,
+html.matugen-theme.dark {
+	--background: #000000;
+	--foreground: #d8d8d8;
+
+	--card: #141414;
+	--card-foreground: #d8d8d8;
+
+	--popover: #141414;
+	--popover-foreground: #d8d8d8;
+
+	--primary: #6a9fb5;
+	--primary-foreground: #000000;
+	--accent: #6a9fb5;
+	--accent-foreground: #000000;
+
+	--secondary: #202020;
+	--secondary-foreground: #d8d8d8;
+
+	--muted: #141414;
+	--muted-foreground: #8a8a8a;
+
+	--destructive: #d06060;
+	--destructive-foreground: #000000;
+
+	--border: #292929;
+	--input: #292929;
+	--outline: #505050;
+	--ring: #6a9fb5;
+
+	--chart-1: #6a9fb5;
+	--chart-2: #90a959;
+	--chart-3: #f4bf75;
+	--chart-4: #d06060;
+	--chart-5: #8a8a8a;
+
+	--sidebar: #000000;
+	--sidebar-foreground: #d8d8d8;
+	--sidebar-primary: #6a9fb5;
+	--sidebar-primary-foreground: #000000;
+	--sidebar-accent: #202020;
+	--sidebar-accent-foreground: #f8f8f8;
+	--sidebar-border: #292929;
+	--sidebar-ring: #6a9fb5;
+}

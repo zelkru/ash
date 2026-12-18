@@ -14,6 +14,7 @@ See [palette.md](palette.md).
 | Discord (Vencord) | `discord/quickcss.css` | paste into Vencord -> Custom CSS |
 | File Pilot | `filepilot/Ash.json` | merge the **Ash** entry into `Colors` in `FPilot-Config.json`, then select **Ash** |
 | rustyfiles | `rustyfiles/Ash/` | copy to `%APPDATA%\rustyfiles\themes\`, then Settings > Appearance: Theme folder **Ash**, Theme **Black** |
+| Limusic | `limusic/matugen.css` | copy to `%APPDATA%\limusic\matugen.css`, then Settings > Appearance > turn on **Wallpaper palette** |
 | ZapFast | `zapfast/Ash.json` | copy to `%APPDATA%\paolino\zapfast\config\themes\`, run `zapfast reload-themes`, select **Ash** |
 
 In Helium, right-click the tab strip or window frame and choose **Browser layout → Vertical**. The same theme covers both tab layouts. The browser controls which surfaces a theme can change.
