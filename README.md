@@ -25,7 +25,7 @@ Close File Pilot and back up `%APPDATA%\Voidstar\FilePilot\FPilot-Config.json`. 
 
 With IosevkaTerm Nerd Font Mono installed, set `"FontName"` and `"InspectorFontName"` inside `"Options"` to `"IosevkaTermNerdFontMono-Regular.ttf"` to use the Ash font in the interface and Inspector.
 
-
 Windows Terminal, Alacritty, Kitty, Zellij, Rofi, and Cinnamon ports live in my
-[dotfiles](https://github.com/zelkru/dots), which also install the VS Code theme.
+[dotfiles](https://github.com/zelkru/dots). Their install scripts clone this repo and set up the VS Code
+theme on Linux, and the Zed, rustyfiles and Limusic themes on Windows.
 Discord client mods go against Discord's terms of service; use at your own risk.
