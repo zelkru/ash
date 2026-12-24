@@ -27,5 +27,5 @@ With IosevkaTerm Nerd Font Mono installed, set `"FontName"` and `"InspectorFontN
 
 
 Windows Terminal, Alacritty, Kitty, Zellij, Rofi, and Cinnamon ports live in my
-[dotfiles](https://github.com/zelkru/dotfiles), which also install the VS Code theme.
+[dotfiles](https://github.com/zelkru/dots), which also install the VS Code theme.
 Discord client mods go against Discord's terms of service; use at your own risk.
